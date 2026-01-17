@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Capricho | Perfumería</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#fff0f6;
+    text-align:center;
+}
+header{
+    background:#e91e63;
+    color:white;
+    padding:25px;
+}
+header h1{
+    margin:0;
+    font-size:36px;
+}
+.envio{
+    background:#ffe3ec;
+    padding:15px;
+    font-weight:bold;
+}
+.contenedor{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin:20px;
+}
+.producto{
+    background:white;
+    width:260px;
+    margin:15px;
+    padding:15px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.producto img{
+    width:100%;
+    border-radius:10px;
+}
+.precio{
+    font-size:20px;
+    color:#e91e63;
+    font-weight:bold;
+}
+.boton{
+    display:block;
+    margin-top:10px;
+    padding:12px;
+    background:#4CAF50;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+.boton:hover{
+    background:#43a047;
+}
+.formulario{
+    background:white;
+    margin:30px auto;
+    padding:20px;
+    max-width:350px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+input{
+    width:90%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+footer{
+    margin:20px;
+    font-size:14px;
+    color:#555;
+}
+
+/* BOTÓN WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 18px;
+    border-radius:50px;
+    font-weight:bold;
+    text-decoration:none;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+.whatsapp:hover{
+    background:#1ebe5d;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Capricho</h1>
+<p>Perfumería</p>
+</header>
+
+<div class="envio">
+🚚 Enviamos los pedidos a domicilio<br>
+✅ Una vez realizado el pago, te contactamos para coordinar la entrega
+</div>
+
+<div class="contenedor">
+
+<div class="producto">
+<img src="perfume1.jpg" alt="Perfume 1">
+<h3>Perfume 1</h3>
+<p class="precio">$10.000</p>
+<a class="boton" href="https://mpago.la/2HujLAk" target="_blank">Comprar con Mercado Pago</a>
+</div>
+
+<div class="producto">
+<img src="perfume2.jpg" alt="Perfume 2">
+<h3>Perfume 2</h3>
+<p class="precio">$12.000</p>
+<a class="boton" href="https://mpago.la/2xE1iKa" target="_blank">Comprar con Mercado Pago</a>
+</div>
+
+<div class="producto">
+<img src="perfume3.jpg" alt="Perfume 3">
+<h3>Perfume 3</h3>
+<p class="precio">$15.000</p>
+<a class="boton" href="https://mpago.la/2BSywDn" target="_blank">Comprar con Mercado Pago</a>
+</div>
+
+</div>
+
+<div class="formulario">
+<h3>📱 Después de pagar</h3>
+<p>Dejá tu número de teléfono o escribinos por WhatsApp</p>
+<input type="tel" placeholder="Ej: 2644153962">
+</div>
+
+<!-- BOTÓN WHATSAPP -->
+<a class="whatsapp" 
+   href="https://wa.me/5492644153962?text=Hola%20realic%C3%A9%20un%20pago%20y%20quiero%20coordinar%20mi%20pedido"
+   target="_blank">
+💬 WhatsApp
+</a>
+
+<footer>
+Capricho © Perfumería
+</footer>
+
+</body>
+</html>
